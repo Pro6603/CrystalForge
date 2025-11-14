@@ -1,0 +1,37 @@
+{
+	"schemaVersion": 1,
+	"id": "crystalforge",
+	"version": "${version}",
+	"name": "CrystalForge",
+	"description": "Make cool new stuff out of amethyst shards!",
+	"authors": [
+		"Pro6603"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "MIT",
+	"icon": "assets/crystalforge/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"de.pro.crystalforge.CrystalForge"
+		],
+		"client": [
+			"de.pro.crystalforge.CrystalForgeClient"
+		]
+	},
+	"mixins": [
+		"crystalforge.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.17.3",
+		"minecraft": "~1.21",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}
