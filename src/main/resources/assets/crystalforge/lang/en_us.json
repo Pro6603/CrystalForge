@@ -3,5 +3,8 @@
   "item.crystalforge.raw_pink_garnet": "Raw Pink Garnet",
 
   "block.crystalforge.pink_garnet_block": "Block of Pink Garnet",
-  "block.crystalforge.raw_pink_garnet_block": "Raw Pink Garnet Block"
+  "block.crystalforge.raw_pink_garnet_block": "Raw Pink Garnet Block",
+
+  "itemgroup.tutorialmod.pink_garnet_items": "Pink Garnet Items",
+  "itemgroup.tutorialmod.pink_garnet_blocks": "Pink Garnet Blocks"
 }

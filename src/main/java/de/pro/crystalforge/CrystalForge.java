@@ -1,6 +1,7 @@
 package de.pro.crystalforge;
 
 import de.pro.crystalforge.block.ModBlocks;
+import de.pro.crystalforge.item.ModItemGroups;
 import de.pro.crystalforge.item.ModItems;
 import net.fabricmc.api.ModInitializer;
 
@@ -14,6 +15,8 @@ public class CrystalForge implements ModInitializer {
 
 	@Override
 	public void onInitialize() {
+
+		ModItemGroups.registerItemGroups();
 
 		ModItems.registerModItems();
 		ModBlocks.registerModBlocks();
